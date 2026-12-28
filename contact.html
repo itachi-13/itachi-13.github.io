@@ -1,79 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="author" content="Ameer Ibrahim" />
+        <meta name="keywords" content="Ameer, Ameer Ibrahim, Portfolio" />
+        <meta name="description" content="Ameer Ibrahim Portfolio" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#000000" />
 
-<head>
-    <meta charset="utf-8" />
-    <meta name="author" content="Ameer Ibrahim">
-    <meta name="keywords" content="Ameer, Ameer Ibrahim, Portfolio">
-    <meta name="description" content="Ameer Ibrahim Portfolio" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+        <link rel="icon" href="/logo.png" type="image/png" />
+        <link rel="apple-touch-icon" href="/logo.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Noto+Serif+Khojki:wght@600&family=Open+Sans:wght@400&display=swap"
+        />
 
-    <link rel="shortcut icon" href="/src/Ameer logo.png" type="image/png" />
-    <link rel="apple-touch-icon" href="/src/Ameer logo.png" />
-    <!-- Bootstrap 
-        ======================================================= -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <title>Ameer Ibrahim</title>
+    </head>
 
-    <link rel="stylesheet" href="../style.css">
-
-    <title>Ameer Ibrahim</title>
-
-
-</head>
-
-<body>
-    <nav class="navbar fixed-top bg-color navbar-light">
-        <div class="container">
-            <a href="/"><img src='/img/Ameer logo.svg' alt="Logo" class='logo' /></a>
-
-            <a href="/" class="close-icon"></a>
-        </div>
-    </nav>
-
-    <section id='contact' style="padding-top: 150px; margin-bottom: 100px;">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <div class='row justify-content-center mt-5'>
-                <div class='col-md-8'>
-                    <form>
-                        <div class='row'>
-                            <div class='col-lg'>
-                                <div class="mb-3 mt-3">
-                                    <label for="name">Your Name</label>
-                                    <input type="name" class="form-control mt-1" id="name" placeholder="" name="name"
-                                        required />
-                                </div>
-
-                                <div class="mb-3">
-                                    <label for="email">Email</label>
-                                    <input type="email" class="form-control mt-1" id="email" placeholder="" name="email"
-                                        required />
-                                </div>
-
-                                <div class="mb-3">
-                                    <label for="phone-number">Phone</label>
-                                    <input type="tel" class="form-control mt-1" id="phone-number" placeholder=""
-                                        name="phone-number" />
-                                </div>
-                            </div>
-
-                            <div class='col-lg'>
-                                <div class="mb-3 mt-3">
-                                    <label for="message">Message</label>
-                                    <textarea class="form-control mt-1" id="message" name="text" required></textarea>
-                                </div>
-                            </div>
-                        </div>
-
-                        <button type="submit" class="btn mt-3">Send Message</button>
-                    </form>
-                </div>
-            </div>
-
-        </div>
-    </section>
-</body>
-
+    <body
+        class="min-w-80 bg-white font-open text-sm leading-normal tracking-wider"
+    >
+        <div id="root"></div>
+        <script type="module" src="/src/contact.jsx"></script>
+    </body>
 </html>
