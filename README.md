@@ -18,8 +18,10 @@ npm run lint
 - `src/components/` holds the sections. Jobs, projects and testimonials are arrays at the top of `Experience.jsx`, `Projects.jsx` and `Testimonials.jsx`.
 - `src/links.js` holds the email address, phone number and profile URLs.
 - `src/index.css` holds the Tailwind theme: colors, fonts and breakpoints.
-- `public/` is copied to `dist/` as is. It includes the CV and the `CNAME` file for the custom domain.
+- `public/` is copied to `dist/` as is. It includes the CV.
 
 ## Deployment
 
-GitHub Pages has to serve the contents of `dist/`, not the repository root.
+Every push to `master` builds the site and publishes `dist/` through `.github/workflows/deploy.yml`. It can also be run by hand from the Actions tab.
+
+This needs **Settings > Pages > Source** set to **GitHub Actions**. The custom domain is set on the same page; GitHub ignores `CNAME` files for sites published this way.
