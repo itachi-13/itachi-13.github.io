@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+    --breakpoint-sm: 36rem;
+    --breakpoint-md: 48rem;
+    --breakpoint-lg: 62rem;
+    --breakpoint-xl: 75rem;
+    --breakpoint-2xl: 87.5rem;
+
+    --font-sans:
+        "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        sans-serif;
+    --font-open: "Open Sans", sans-serif;
+    --font-serif: "Noto Serif Khojki", serif;
+    --font-script: "Qwitcher Grypen", cursive;
+    --font-mono: "JetBrains Mono", monospace;
+
+    --text-xs--line-height: 1.6;
+    --text-sm--line-height: 1.6;
+
+    --color-brand: #6f45e5;
+    --color-brand-strong: #5f30e2;
+    --color-brand-deep: #2a009e;
+    --color-accent: #670ce6;
+    --color-link-hover: #0a58ca;
+    --color-lavender: #f5eaff;
+    --color-ink: #151515;
+    --color-navy: #01034a;
+    --color-midnight: #020628;
+    --color-mist: #fafafa;
+
+    --default-transition-timing-function: ease;
+
+    --animate-shake: shake 0.25s;
+
+    @keyframes shake {
+        10%,
+        30% {
+            transform: rotate(15deg);
+        }
+        20%,
+        40% {
+            transform: rotate(-15deg);
+        }
+    }
+}
+
+@layer base {
+    ::selection {
+        color: white;
+        background-color: var(--color-brand-strong);
+        -webkit-text-fill-color: white;
+    }
+}
+
+/* --radius is sqrt(--size² + --offset²) */
+@utility bg-wave {
+    --size: 100px;
+    --offset: 150px;
+    --radius: 180.3px;
+    background:
+        radial-gradient(
+                var(--radius) at 50% calc(100% - (var(--size) + var(--offset))),
+                var(--color-lavender) 99%,
+                #0000 101%
+            )
+            calc(50% - 2 * var(--size)) 0 / calc(4 * var(--size)) 100%,
+        radial-gradient(
+                var(--radius) at 50% calc(100% + var(--offset)),
+                #0000 99%,
+                var(--color-lavender) 101%
+            )
+            50% calc(100% - var(--size)) / calc(4 * var(--size)) 100% repeat-x;
+}
