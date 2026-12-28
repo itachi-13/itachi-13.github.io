@@ -9,7 +9,7 @@ import cardBottom from "../assets/profile-card-bottom.png";
 import profilePicture from "../assets/profile-picture.jpg";
 import xIcon from "../assets/x-icon.svg";
 import { useInView } from "../hooks/useInView.js";
-import { EMAIL, LINKEDIN_URL, PHONE, PHONE_HREF } from "../links.js";
+import { EMAIL, LINKEDIN_URL, PHONE, PHONE_HREF, X_URL } from "../links.js";
 import ExternalLink from "./ExternalLink.jsx";
 
 const CONTACT_ITEMS = [
@@ -23,7 +23,7 @@ const CONTACT_ITEMS = [
 ];
 
 const SOCIAL_LINKS = [
-    { label: "X", href: "https://x.com", icon: xIcon },
+    { label: "X", href: X_URL, icon: xIcon },
     {
         label: "Facebook",
         href: "https://www.facebook.com",
